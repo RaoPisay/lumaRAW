@@ -1447,6 +1447,7 @@ impl LumaRawApp {
                                 ("1 – 5", "Assign 1–5 star rating (repeat to clear)"),
                                 ("Space", "Start / Pause slideshow"),
                                 ("I / B / E", "Toggle Inspector / Toggle Filmstrip / Export"),
+                                ("?", "Open / Close Keyboard Shortcuts page"),
                                 ("Ctrl + N", "Open a separate LumaRAW window (--new-window)"),
                             ];
                             for (k, v) in rows {

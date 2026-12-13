@@ -34,6 +34,7 @@ const SHORTCUT_GROUPS: Array<{ title: string; items: Array<[string, string]> }> 
       ['I', 'Toggle EXIF metadata & RGB histogram panel'],
       ['B', 'Toggle bottom filmstrip & filter rail'],
       ['E', 'Export rotated & flipped image to disk'],
+      ['?', 'Open / Close Keyboard Shortcuts page'],
       ['Ctrl + N', 'Open a second LumaRAW window (Desktop app)'],
     ],
   },
