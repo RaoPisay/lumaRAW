@@ -1,0 +1,6 @@
+{
+  "name": "LumaRAW",
+  "description": "Fast, offline-first local RAW and photography viewer with a minimal neutral-gray darkroom interface and native Rust egui desktop project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
