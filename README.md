@@ -8,6 +8,15 @@ This repository contains two synchronized deliverables:
 
 ---
 
+## Download Ready-to-Use Windows 64-bit Executables
+
+| Package | Type | Direct Download |
+| --- | --- | --- |
+| **`LumaRAW-Setup-x64.exe`** | **Installer** (Start Menu/Desktop shortcuts, Windows Default Image Viewer registration & clean uninstaller) | [Download Installer (`LumaRAW-Setup-x64.exe`)](https://github.com/RaoPisay/lumaRAW/raw/main/LumaRAW-Setup-x64.exe) |
+| **`lumaraw-win64.exe`** | **Direct Plug & Play** (Standalone portable 64-bit executable — run immediately with no installation) | [Download Portable EXE (`lumaraw-win64.exe`)](https://github.com/RaoPisay/lumaRAW/raw/main/lumaraw-win64.exe) |
+
+---
+
 ## Core Capabilities
 
 - **100% Offline & Local**: Zero external network calls, zero remote fonts or CDNs, and zero telemetry.
